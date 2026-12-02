@@ -570,6 +570,14 @@
       "addresses": [
         "0xe5e702641ea86f4ae6cc3cdaed2b886f976be044"
       ]
+    },
+    {
+      "name": "Chainlink CCIP OnRamp 2.0.0, Ethereum",
+      "abi": "bound/ccip/OnRamp.json",
+      "chain": 1,
+      "addresses": [
+        "0xc3423f3fb30857d9c14717b119884b1b63d250b7"
+      ]
     }
   ]
 }
