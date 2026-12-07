@@ -1,0 +1,84 @@
+[
+  {
+    "anonymous": false,
+    "name": "CCIPMessageSent",
+    "type": "event",
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "uint64",
+        "name": "destChainSelector",
+        "type": "uint64"
+      },
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+      },
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "messageId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "feeToken",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "tokenAmountBeforeTokenPoolFees",
+        "type": "uint256"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes",
+        "name": "encodedMessage",
+        "type": "bytes"
+      },
+      {
+        "indexed": false,
+        "internalType": "struct OnRamp.Receipt[]",
+        "name": "receipts",
+        "type": "tuple[]",
+        "components": [
+          {
+            "internalType": "address",
+            "name": "issuer",
+            "type": "address"
+          },
+          {
+            "internalType": "uint32",
+            "name": "destGasLimit",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint32",
+            "name": "destBytesOverhead",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint256",
+            "name": "feeTokenAmount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes",
+            "name": "extraArgs",
+            "type": "bytes"
+          }
+        ]
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes[]",
+        "name": "verifierBlobs",
+        "type": "bytes[]"
+      }
+    ]
+  }
+]
