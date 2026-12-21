@@ -1,0 +1,93 @@
+[
+  {
+    "name": "OrdersMatched",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "buyHash",
+        "type": "bytes32",
+        "indexed": false
+      },
+      {
+        "name": "sellHash",
+        "type": "bytes32",
+        "indexed": false
+      },
+      {
+        "name": "maker",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "taker",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "price",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "metadata",
+        "type": "bytes32",
+        "indexed": true
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "atomicMatch_",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "addrs",
+        "type": "address[14]"
+      },
+      {
+        "name": "uints",
+        "type": "uint256[18]"
+      },
+      {
+        "name": "feeMethodsSidesKindsHowToCalls",
+        "type": "uint8[8]"
+      },
+      {
+        "name": "calldataBuy",
+        "type": "bytes"
+      },
+      {
+        "name": "calldataSell",
+        "type": "bytes"
+      },
+      {
+        "name": "replacementPatternBuy",
+        "type": "bytes"
+      },
+      {
+        "name": "replacementPatternSell",
+        "type": "bytes"
+      },
+      {
+        "name": "staticExtradataBuy",
+        "type": "bytes"
+      },
+      {
+        "name": "staticExtradataSell",
+        "type": "bytes"
+      },
+      {
+        "name": "vs",
+        "type": "uint8[2]"
+      },
+      {
+        "name": "rssMetadata",
+        "type": "bytes32[5]"
+      }
+    ],
+    "outputs": [],
+    "payable": true,
+    "constant": false,
+    "stateMutability": "payable"
+  }
+]
