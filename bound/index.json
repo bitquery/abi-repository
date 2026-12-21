@@ -578,6 +578,15 @@
       "addresses": [
         "0xc3423f3fb30857d9c14717b119884b1b63d250b7"
       ]
+    },
+    {
+      "name": "Uniswap v1 exchange templates, the code every exchange of the factories 0xbdec57d323deb07959d9ff5ffccd5f055f313380 and 0x90d882b2789523403ff263d1f93ead986c38446c forwards to, Polygon",
+      "abi": "uniswap/UniswapV1Exchange.lite.abi",
+      "chain": 137,
+      "addresses": [
+        "0x8d33f7b14ace5dc60b6ab30872a68341afb06de4",
+        "0xf3c8b8976d3bfaea05d5da308d5c2effa21fb510"
+      ]
     }
   ]
 }
